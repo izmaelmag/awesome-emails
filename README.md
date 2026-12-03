@@ -24,6 +24,7 @@ List of tools, articles and videos about email design and development
 * [Litmus](https://litmus.com): testing your mail and generationg screenshots in most populat email clients
 * [Mailchimp](https://mailchimp.com/): email marketing platform
 * [Publicate](https://publicate.it): online service for email newsletters
+* [Elma](https://elma.sh): email API and SMTP relay that also runs newsletters and lifecycle campaigns from the same contact list; free for 1,000 emails a month
 
 ### Apps
 * [Polymail (iOS, MacOS)](https://polymail.io/) — Simple, Beautiful, Powerful Email
